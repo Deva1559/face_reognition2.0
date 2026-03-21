@@ -1,7 +1,4 @@
-"""
-Simple script to add a new person to the face recognition system
-This runs independently to avoid threading issues with the web server
-"""
+
 
 import cv2
 import os
